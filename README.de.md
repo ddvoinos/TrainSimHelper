@@ -12,7 +12,7 @@ Ein kostenloser Begleiter für Train Sim World 7 unter Windows. Dein Zug macht s
 
 **Ansagen.** Gong, nächster Halt, Gleis, Anschlüsse, Ausstiegsseite, Verspätung, Halt vor einem Signal, Bordrestaurant. ICE, IC, RE, RB, S-Bahn, FlixTrain und TGV haben jeweils eigene Texte und einen eigenen Gong. Züge in Großbritannien und den USA sprechen Englisch. Der TGV spricht Französisch, Englisch und Deutsch.
 
-**Anzeige über dem Spiel.** Geschwindigkeit, nächste Limits und Signale, Neigung, Bremspunkt, Ankunft und Verspätung. Größe und Ecke wählst du selbst.
+**Anzeige über dem Spiel.** Geschwindigkeit, nächste Limits und Signale, Neigung, Bremspunkt, Ankunft und Verspätung. Größe, Platz auf dem Bildschirm und Sprache wählst du selbst.
 
 ![Anzeige](docs/panel.png)
 

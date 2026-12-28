@@ -12,7 +12,7 @@ A free companion for Train Sim World 7 on Windows. Your train makes its announce
 
 **Announcements.** Chime, next stop, platform, connections, side of the exit, delay, waiting at a signal, restaurant car. ICE, IC, RE, RB, S-Bahn, FlixTrain and TGV each have their own wording and chime. Trains in Britain and the USA speak English. The TGV speaks French, English and German.
 
-**Panel over the game.** Speed, next limits and signal, gradient, braking point, arrival time and delay. You choose its size and corner.
+**Panel over the game.** Speed, next limits and signal, gradient, braking point, arrival time and delay. You choose its size, its place on the screen and its language.
 
 ![Panel](docs/panel.png)
 
