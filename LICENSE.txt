@@ -1,0 +1,15 @@
+TrainSimHelper
+Copyright (c) 2026 dvoinos
+
+You may download, install and use TrainSimHelper free of charge for personal purposes. Videos, streams and
+screenshots made with it are yours, whether you earn money with them or not.
+
+Without the author's written permission you may not
+  - sell TrainSimHelper or parts of it,
+  - publish it or a changed version anywhere else; please link to the official page instead,
+  - use its name or icon for another program.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. AS FAR AS THE LAW ALLOWS, THE
+AUTHOR IS NOT LIABLE FOR ANY DAMAGE ARISING FROM THE SOFTWARE OR ITS USE.
+
+Third-party parts keep their own licences, see THIRD-PARTY.txt. These rules do not limit any right those licences give you.
