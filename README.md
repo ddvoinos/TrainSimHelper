@@ -12,7 +12,7 @@ A free companion for Train Sim World 7 on Windows. Your train makes its announce
 
 **Announcements.** Chime, next stop, platform, connections, side of the exit, delay, waiting at a signal, restaurant car. ICE, IC, RE, RB, S-Bahn, FlixTrain and TGV each have their own wording and chime. Trains in Britain and the USA speak English. The TGV speaks French, English and German.
 
-**Panel over the game.** Speed, next limits and signal, gradient, braking point, arrival time and delay. You choose its size, its place on the screen and its language.
+**Panel over the game.** Speed, next limits and signal, gradient, braking point, arrival time and delay. You choose its size, its place on the screen, its language and how transparent its background is.
 
 ![Panel](docs/panel.png)
 
@@ -28,6 +28,8 @@ A free companion for Train Sim World 7 on Windows. Your train makes its announce
 
 **“Won't move?”** Reads the switches in your cab and tells you which one keeps the train from moving.
 
+**Start the game.** With the Steam version, one button opens Train Sim World with your launch options.
+
 **Log.** Distance, punctuality, records and achievements. Every trip can become a picture or a 15-second video.
 
 ![Trip](docs/trip.png)
@@ -42,7 +44,7 @@ A free companion for Train Sim World 7 on Windows. Your train makes its announce
 
 The program leads you through these steps on its first start. The button “Download voices” adds the German, English and French Windows voices, Windows asks for permission once.
 
-You need Windows 10 or 11 and Train Sim World 7 from Steam or Epic Games. The Microsoft Store version has no field for launch options, so the connection to the game may not work there.
+You need Windows 10 or 11 and Train Sim World 7 from Steam or Epic Games. If you bought the game itself in the Microsoft Store: that version of the game has no field for launch options, so the program may not be able to connect to it.
 
 ## Good to know
 
@@ -60,4 +62,4 @@ What changed: [CHANGELOG.md](CHANGELOG.md).
 
 Free for personal use, see [LICENSE.txt](LICENSE.txt). Third-party parts keep their own licences, see [THIRD-PARTY.txt](THIRD-PARTY.txt).
 
-TrainSimHelper is an unofficial fan project. It is not affiliated with Dovetail Games or any railway company. Train Sim World is a trademark of Dovetail Games.
+TrainSimHelper is an unofficial fan project. It is not affiliated with Dovetail Games or any railway company. Train Sim World is a trademark of Dovetail Games. It is also not related to TrainSim-Helper by Havner, a tool for Train Simulator Classic.

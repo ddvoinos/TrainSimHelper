@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.4
+
+- The background of the panel in the game can be made see-through: a new slider in Settings, the figures stay crisp
+- “Start the game” button: starts Train Sim World through Steam with your launch options
+- RE trains announce stops the way real ones do: “Nächste Station: …”
+- After an update the program shows what is new, once
+- The Russian version is now Russian throughout, including the map, the trip and the units
+
 ## 1.0.3
 
 - Ready-made scenarios of the game are recognised by the place of the train: line, stops and destination instead of “PlayerService” or a namesake from another route

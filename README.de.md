@@ -12,7 +12,7 @@ Ein kostenloser Begleiter für Train Sim World 7 unter Windows. Dein Zug macht s
 
 **Ansagen.** Gong, nächster Halt, Gleis, Anschlüsse, Ausstiegsseite, Verspätung, Halt vor einem Signal, Bordrestaurant. ICE, IC, RE, RB, S-Bahn, FlixTrain und TGV haben jeweils eigene Texte und einen eigenen Gong. Züge in Großbritannien und den USA sprechen Englisch. Der TGV spricht Französisch, Englisch und Deutsch.
 
-**Anzeige über dem Spiel.** Geschwindigkeit, nächste Limits und Signale, Neigung, Bremspunkt, Ankunft und Verspätung. Größe, Platz auf dem Bildschirm und Sprache wählst du selbst.
+**Anzeige über dem Spiel.** Geschwindigkeit, nächste Limits und Signale, Neigung, Bremspunkt, Ankunft und Verspätung. Größe, Platz auf dem Bildschirm, Sprache und Transparenz des Hintergrunds wählst du selbst.
 
 ![Anzeige](docs/panel.png)
 
@@ -28,6 +28,8 @@ Ein kostenloser Begleiter für Train Sim World 7 unter Windows. Dein Zug macht s
 
 **„Fährt nicht?“** Liest die Schalter in deinem Führerstand und sagt dir, welcher den Zug aufhält.
 
+**Spiel starten.** Bei der Steam-Version öffnet ein Knopf Train Sim World mit deinen Startoptionen.
+
 **Logbuch.** Strecke, Pünktlichkeit, Rekorde und Erfolge. Aus jeder Fahrt wird auf Wunsch ein Bild oder ein Video von 15 Sekunden.
 
 ![Fahrt](docs/trip.png)
@@ -42,7 +44,7 @@ Ein kostenloser Begleiter für Train Sim World 7 unter Windows. Dein Zug macht s
 
 Beim ersten Start führt dich das Programm durch diese Schritte. Der Knopf „Stimmen herunterladen“ holt die deutsche, englische und französische Stimme von Windows, dafür fragt Windows einmal nach Erlaubnis.
 
-Du brauchst Windows 10 oder 11 und Train Sim World 7 von Steam oder Epic Games. In der Version aus dem Microsoft Store gibt es kein Feld für Startoptionen, dort klappt die Verbindung zum Spiel möglicherweise nicht.
+Du brauchst Windows 10 oder 11 und Train Sim World 7 von Steam oder Epic Games. Wenn du das Spiel selbst im Microsoft Store gekauft hast: Diese Version des Spiels hat kein Feld für Startoptionen, deshalb kann sich das Programm vielleicht nicht mit ihr verbinden.
 
 ## Gut zu wissen
 
@@ -58,4 +60,4 @@ Etwas funktioniert nicht, oder du hast eine Idee? Einstellungen, „Problem meld
 
 Kostenlos für den privaten Gebrauch, siehe [LICENSE.txt](LICENSE.txt). Teile von Dritten behalten ihre eigenen Lizenzen, siehe [THIRD-PARTY.txt](THIRD-PARTY.txt).
 
-TrainSimHelper ist ein inoffizielles Fanprojekt und steht in keiner Verbindung zu Dovetail Games oder einem Bahnunternehmen. Train Sim World ist eine Marke von Dovetail Games.
+TrainSimHelper ist ein inoffizielles Fanprojekt und steht in keiner Verbindung zu Dovetail Games oder einem Bahnunternehmen. Train Sim World ist eine Marke von Dovetail Games. Mit TrainSim-Helper von Havner, einem Programm für den Train Simulator Classic, hat es ebenfalls nichts zu tun.
